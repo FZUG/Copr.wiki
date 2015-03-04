@@ -94,6 +94,10 @@ What Copr means?
 -
 Cool Other Package Repositories
 
+Copr是什么意思?
+-
+又一个酷包源
+
 How can I tell yum to prefer Copr packages
 -
 If for some reason you build package with the same version-release in Copr as are distributed in official repos (which is discouraged - you should bump up release) and you want to tell yum to prefer Copr packages over distribution ones, then you you should also add cost=900 to the .repo file.
