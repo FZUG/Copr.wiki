@@ -4,6 +4,10 @@ What is the purpose of Copr?
 -
 It is build system. Available for everybody. You provide src.rpm, Copr provides yum repository. You just need a ​FAS account. You can use it for upstream builds, for continuous integration, or to provide yum repos for user for your project if you are not yet in Fedora.
 
+Copr是做什么的？ 
+- 
+这是(一个云)构建系统。适用于每一个人。您(只需)提供src.rpm，Copr提供yum源。你只需要一个FAS帐户。你可以用它做为上游构建，持续集成，或者为您的项目使用用户提供yum源如果你还没有开始用Fedora。
+
 What I can build in Copr?
 -
 You agree not to use Coprs to upload software code or other material ("Material") that:
