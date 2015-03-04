@@ -1,4 +1,4 @@
-Welcome to the Copr wiki!
+#FAQ:
 
 What is the purpose of Copr?
 -
