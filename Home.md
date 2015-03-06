@@ -1,4 +1,6 @@
-#FAQ:
+#FAQ 
+#常见问题
+
 
 What is the purpose of Copr?
 -
@@ -46,9 +48,17 @@ Can I have more yum repositories?
 -
 Yes. Each user can have more than one project. And each project have one yum repository - to be more precise one per chroot.
 
+我可以有多个yum源吗?
+-
+当然。每个用户可以拥有多个项目。每个项目有一个yum源-更准确的说是一个[chroot](http://zh.wikipedia.org/wiki/Chroot)。
+
 Can I submit more builds at once?
 -
 Yes. Just separate them by space or new line. However we do not guarantee build order.
+
+我可以一次提交多个编译吗?
+-
+当然。仅需用空格或者换行分开它们。尽管我们不确保编译顺序。
 
 What happens when I try to build the same package of the same version again?
 -
