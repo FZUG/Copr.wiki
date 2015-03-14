@@ -32,17 +32,17 @@ It would be nice if you state license of your packages in Description or Install
 
 您没有权利上传或使用 侵犯了任何第三方的知识产权或其他适用法律 的材料；
 
-所属于非 [Fedora 可接受的许可列表](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Good_Licenses) 外的一份或部分许可 (该列表可能会不时由Fedora 项目委员会修改)；
+所属于非 [Fedora 可接受的许可列表](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Good_Licenses) 外的一份或部分许可 (该列表可能会不时由 Fedora 项目委员会修改)；
 
-被归类为[禁止项目的](https://fedoraproject.org/wiki/Forbidden_​​items)(可能会不时由 Fedora 项目委员会修改)；
+被归类为 [禁止项目的](https://fedoraproject.org/wiki/Forbidden_​​items)(可能会不时由 Fedora 项目委员会修改)；
 
 旨在干扰，终止，过载损坏，损害或破坏 COPRS 或 Fedora 项目基础设施的；
 
-违反了 Fedora 项目的任何规则或准则的；
+违反 Fedora 项目的任何规则或准则的；
 
 违反任何适用的法律和法规的。
 
-检查 许可 是您的责任，请确保您的 公开repo源 不违反相关法律法规。
+检查 许可 是您的责任，请确保您的公开 repo 源不违反相关法律法规。
 
 如果你认为某些 repo 可能会违反许可，您可以点击 法律标志 - 每个项目有专用文本区域，通知会发送给管理员并将采取相应的行动。
 
@@ -154,3 +154,7 @@ Sometimes people are reporting that they updated they src.rpm file, submit the n
 I have a problem. I need to talk to a human
 -
 We do not provide support per se, but try your luck here: ​https://fedorahosted.org/copr/wiki#Communications
+
+我有一个问题需要找人解决
+-
+我们本身不提供支持服务，但是你可以在 [IRC](http://irc.fdzh.org) 试下你的运气。
