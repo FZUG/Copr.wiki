@@ -8,7 +8,7 @@ It is build system. Available for everybody. You provide src.rpm, Copr provides 
 
 Copr是做什么的？ 
 - 
-这是(一个云)构建系统。适用于每一个人。您(只需)提供src.rpm，Copr提供yum源。你只需要一个FAS帐户。你可以用它做为上游构建，持续集成，或者为您的项目使用用户提供yum源如果你还没有开始用Fedora。
+是构建系统。每个人都可以(免费)使用。您提供 src.rpm ，Copr 提供 yum 源。你只需要一个 FAS 帐户。你可以用它为上游构建，持续集成，或者为您的项目用户提供 yum 源(如果你还没有开始用Fedora)。
 
 What I can build in Copr?
 -
@@ -157,4 +157,4 @@ We do not provide support per se, but try your luck here: ​https://fedorahoste
 
 我有一个问题需要找人解决
 -
-我们本身不提供支持服务，但是你可以在 [IRC](http://irc.fdzh.org) 试下你的运气。
+我们本身不提供支持服务，但你可以在 [IRC](http://irc.fdzh.org) 试下运气。
