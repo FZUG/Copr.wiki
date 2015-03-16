@@ -34,7 +34,7 @@ It would be nice if you state license of your packages in Description or Install
 
 所属于非 [Fedora 可接受的许可列表](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Good_Licenses) 外的一份或部分许可 (该列表可能会不时由 Fedora 项目委员会修改)；
 
-被归类为 [禁止项目的](https://fedoraproject.org/wiki/Forbidden_​​items)(可能会不时由 Fedora 项目委员会修改)；
+被归类为 [禁止项目的](https://fedoraproject.org/wiki/Forbidden_items)(可能会不时由 Fedora 项目委员会修改)；
 
 旨在干扰，终止，过载损坏，损害或破坏 COPRS 或 Fedora 项目基础设施的；
 
