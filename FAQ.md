@@ -87,41 +87,79 @@ What happens when I try to build the same package of the same version again?
 -
 Your new package will be skipped and marked as built successfully. That is mainly because we are saving user's time and the build power by building just packages of new version. That enables user to submit the same build query as usual while changing just some of their packages. If you need to have your change built, please provide a package with bumped up version.
 
+
+当我再次编译同一版本的某个包时会发生什么？
+-
+你的“新包”会跳过并标记为编译成功。主要因为我们只编译新版本的包，以节约用户的时间和（机器的）编译能力。这允许用户在包发生一些改变的时候可以和往常一样去提交同样的编译队列。如果你需要改变你的编译，请提供升级版包。
+
 Can I depend on other packages, which are not in Fedora/EPEL?
 -
 Yes. They just need to be available in some yum repo. It can be either other Copr repo or thirdparty yum repo (e.g jpackage). Click on "Edit" in your project and add them into "Repos" field. Packages from your project are available in build time as well. But just from that project you are building into. Not from your others projects.
+
+我可以依赖在 Fedora/EPEL 外的其他包吗？
+-
+当然。请在 Repos 区域添加。在同一项目里编译的包也可以使用。请注意在该项目外的不可以。
 
 Can I give access to my repo to my team mate?
 -
 Yes. If somebody want to build into your project and you want give hime access, just point him to your Copr project page, he should then click on "Permission" tab. And request permission he want. "Builder" can just submit builds. "Admin" can approve permissions requests. You then navigate to the same "Permission" tab and either approve or reject the request.
 
+我可以给我的同事进入我的源的权限吗？
+-
+可以。在 Permission 标签里，可以赋予 Builder (只能提交编译）权限和 Admin (可以通过权限申请）权限。你可以在该标签下通过或驳回（好友权限）申请。
+
 Do you have command line client?
 -
 Yes. Just do yum install copr-cli and learn more by man copr-cli.
+
+Copr有命令行客户端吗？
+-
+官方有。我们暂无。
 
 Do you have an API?
 -
 Yes. See link in footer of every Copr page. Or jump directly to the ​API page.
 
+你们有 API 吗？
+-
+有。[API](https://copr.fdzh.org/api/)
+
 How long do you keep the builds?
 -
 We keep the last successful build from each package indefinitely. All other builds (old packages, failed builds) are deleted after 14 days.
+
+你们会保存编译结果多长时间？
+-
+我们会无限期保存最新的编译好的包。其他（过期的，失败的）会在 14 天后删除。违规的会立即删除。
 
 How is Copr pronounced?
 -
 In American English Copr is pronounced /kä'pər/ like the metallic element spelled "copper".
 
+Copr怎么读？
+-
+读作 /kä'pər/, 就像金属元素 copper 的发声一样。
+
 Why another buildsystem?
 -
 We didn't start off to create another buildsystem. We originally just wanted to make building third party rpm repositories easier. But after talking to the koji developers and the developers who are building packages for CentOS we realized that there's a need for a maintainable, pluggable, lightweight build system.
+
+为什么做这另外一个编译系统呢？
+-
+我们初衷不是建立一个新的编译系统。我们最初希望可以尽快编译第三方 rpm 源。但是在通过和 koji 的开发者（为 CentOS 打包）聊过之后，我们意识到我们需要一个可维护的，可植入的，轻量级的编译系统。
 
 Did you consider OBS?
 -
 Yes, we did. See ​Copr and integration with Koji and ​Copr Implemented using OBS And the ​mailing list discussion, as well as the ​conclusion.
 
+你们考虑过 OBS 吗？
+-
+是的，我们考虑过。这是我们的[结论](https://lists.fedoraproject.org/pipermail/devel/2013-September/188751.html)
+
 Can I get notifications from Copr builds?
 -
 Yes, you can. Enable email/irc/android notifications at ​Fedora notifications service.
+
 
 What Copr means?
 -
@@ -134,6 +172,7 @@ Copr是什么意思?
 How can I tell yum to prefer Copr packages
 -
 If for some reason you build package with the same version-release in Copr as are distributed in official repos (which is discouraged - you should bump up release) and you want to tell yum to prefer Copr packages over distribution ones, then you you should also add cost=900 to the .repo file.
+
 
 Can Copr build directly from git?
 -
