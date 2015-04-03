@@ -10,6 +10,14 @@ Copr是做什么的？
 - 
 是构建系统。每个人都可以(免费)使用。您提供 src.rpm ，Copr 提供 yum 源。你只需要一个 FAS 帐户。你可以用它为上游构建，持续集成，或者为您的项目用户提供 yum 源(如果你还没有开始用Fedora)。
 
+Tutorial
+-
+See [screenshots tutorial](http://ppt.fdzh.org/3935ce2fc65dd14a5e48#/) for interacting with ​copr.fdzh.org
+
+如何使用？
+-
+查看[快速入门](http://ppt.fdzh.org/3935ce2fc65dd14a5e48#/)
+
 What I can build in Copr?
 -
 You agree not to use Coprs to upload software code or other material ("Material") that:
@@ -48,10 +56,6 @@ It would be nice if you state license of your packages in Description or Install
 
 如果您能够在介绍或安装指南中声明包许可证，想必是极好的。
 
-
-How can I enable a Copr repository?
--
-See HowToEnableRepo
 
 How can I package software as RPM?
 -
