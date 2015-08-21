@@ -12,11 +12,11 @@ Copr是做什么的？
 
 Tutorial
 -
-See [screenshots tutorial](http://ppt.fdzh.org/3935ce2fc65dd14a5e48#/) for interacting with ​copr.fdzh.org
+See [screenshots tutorial](http://slides.fdzh.org/3935ce2fc65dd14a5e48#/) for interacting with ​copr.fdzh.org
 
 如何使用？
 -
-查看[快速入门](http://ppt.fdzh.org/3935ce2fc65dd14a5e48#/)
+查看[快速入门](http://slides.fdzh.org/3935ce2fc65dd14a5e48#/)
 
 What I can build in Copr?
 -
